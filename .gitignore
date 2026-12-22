@@ -1,0 +1,43 @@
+# API key dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# Dependensi
+node_modules/
+
+# Next.js
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+
+# Python (jika dipakai untuk Whisper / yt-dlp)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Video dan audio (hasil unduhan dan klip)
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.part
+*.ytdl
+
+# Model Whisper
+ggml-*.bin
+*.gguf
+
+# Log
+*.log
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
